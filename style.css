@@ -1,0 +1,52 @@
+h1{
+    color: azure;
+    text-align: center;
+    padding: 20px;
+    
+    background-color:darkslategray;
+}
+.h4{
+    color: azure;
+    margin-top: 20px;
+    text-align: right;
+    padding-right: 200px;
+
+    
+    
+}
+body{
+    background-color: rgb(94, 125, 163);
+    color: azure;
+    
+}
+.signup{
+    background-color: darkslateblue;
+    text-align: right;
+    width: 1050px;
+    padding-top: 20px;
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-bottom: 100px;
+
+
+}
+Form{
+    padding-right: 200px;
+}
+.B1{
+    color: azure;
+    background-color:rgb(163, 158, 196);
+    padding: 10px;
+}
+.B2{
+    color: azure;
+    background-color:rgb(163, 158, 196);
+    padding:5px;
+    margin-left: 10px;
+}
+
+
+
+
+
+
